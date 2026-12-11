@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/google/go-containerregistry v0.22.1
-	github.com/mark3labs/mcp-go v1.6.0
+	github.com/mark3labs/mcp-go v1.9.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/mod v0.43.0
 )
@@ -25,5 +25,6 @@ require (
 	golang.org/x/sync v0.24.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
+	golang.org/x/time v0.14.0 // indirect
 	gotest.tools/v3 v3.5.2 // indirect
 )
